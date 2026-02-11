@@ -1,0 +1,20 @@
+# General
+.DS_Store
+.env
+.env.bak
+*.log
+
+# Docker
+docker-compose.yml.bak
+
+# Dependencies
+node_modules/
+vendor/
+
+# Folders (if you want to ignore specific build artifacts)
+dashboard-frontend/dist/
+dashboard-frontend/.next/
+dashboard-laravel/storage/*.key
+dashboard-laravel/public/storage
+dashboard-laravel/public/hot
+dashboard-laravel/public/mix-manifest.json
