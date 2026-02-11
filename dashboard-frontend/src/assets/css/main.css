@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-aqua-50: #f0fdfa;
+  --color-aqua-100: #ccfbf1;
+  --color-aqua-200: #99f6e4;
+  --color-aqua-300: #5eead4;
+  --color-aqua-400: #2dd4bf;
+  --color-aqua-500: #14b8a6;
+  --color-aqua-600: #0d9488;
+  --color-aqua-700: #0f766e;
+  --color-aqua-800: #115e59;
+  --color-aqua-900: #134e4a;
+  --color-aqua-950: #042f2e;
+}
+
+@layer base {
+  body {
+    @apply bg-aqua-950 text-white font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl;
+  }
+
+  .glass-card {
+    @apply bg-aqua-900/30 backdrop-blur-md border border-aqua-700/30 rounded-xl shadow-lg hover:border-aqua-500/50 transition-all duration-300;
+  }
+}
